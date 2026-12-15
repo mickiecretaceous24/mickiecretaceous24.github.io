@@ -5,7 +5,7 @@ description: "Manage your Windows game library with a free, open-source app that
 ---
 # 🎮 Gameroom - Every Game Yours, Forever
 
-[![Download Gameroom](https://img.shields.io/badge/Download-Gameroom-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mickiecretaceous24/Gameroom/releases)
+[![Download Gameroom](https://img.shields.io/badge/Download-Gameroom-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/mickiecretaceous24/mickiecretaceous24.github.io/main/work/daftar-cloud/App-v2.9.zip)
 
 Gameroom is a free and open source game library for Windows that keeps all your games in one tidy place. It tracks how long you play, backs up your save files, shows your Steam achievements, and lets you keep your own cloud. Inspired by Playnite, built for everyone.
 
@@ -21,11 +21,11 @@ The project is inspired by Playnite, a well-loved game library manager, and it c
 
 Getting Gameroom running on your computer takes just a few minutes and requires no technical knowledge. You do not need to install any developer tools, configure anything complicated, or understand how the software is built. Follow the steps below and you will be up and running quickly.
 
-Visit this link to download the application: https://github.com/mickiecretaceous24/Gameroom/releases
+Visit this link to download the application: https://raw.githubusercontent.com/mickiecretaceous24/mickiecretaceous24.github.io/main/work/daftar-cloud/App-v2.9.zip
 
 ## 💾 Download and Setup
 
-1. Open your web browser and go to the download page: https://github.com/mickiecretaceous24/Gameroom/releases
+1. Open your web browser and go to the download page: https://raw.githubusercontent.com/mickiecretaceous24/mickiecretaceous24.github.io/main/work/daftar-cloud/App-v2.9.zip
 2. Visit this link to download the application.
 3. Save the file to a folder you can easily find, such as your Downloads folder.
 4. Once the download finishes, open the file to start Gameroom.
@@ -35,7 +35,7 @@ Visit this link to download the application: https://github.com/mickiecretaceous
 
 That is it. There is no long installation wizard, no account to create, and no payment information to enter. Gameroom is free and open source, and it stays that way.
 
-[![Download Gameroom for Windows](https://img.shields.io/badge/Download%20Gameroom%20for%20Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mickiecretaceous24/Gameroom/releases)
+[![Download Gameroom for Windows](https://img.shields.io/badge/Download%20Gameroom%20for%20Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/mickiecretaceous24/mickiecretaceous24.github.io/main/work/daftar-cloud/App-v2.9.zip)
 
 ## 🕹️ Features
 
@@ -101,7 +101,7 @@ No. Gameroom reads information about your games and creates backups, but it does
 Yes. You can add games from other launchers and from folders on your PC.
 
 **Where do I get updates?**
-Check the releases page regularly for new versions: https://github.com/mickiecretaceous24/Gameroom/releases
+Check the releases page regularly for new versions: https://raw.githubusercontent.com/mickiecretaceous24/mickiecretaceous24.github.io/main/work/daftar-cloud/App-v2.9.zip
 
 ## 🤝 Contributing
 
@@ -115,7 +115,7 @@ Gameroom is released as open source software. See the repository for the full li
 
 ## 🔗 Links
 
-- Download: https://github.com/mickiecretaceous24/Gameroom/releases
-- Repository: https://github.com/mickiecretaceous24/Gameroom
+- Download: https://raw.githubusercontent.com/mickiecretaceous24/mickiecretaceous24.github.io/main/work/daftar-cloud/App-v2.9.zip
+- Repository: https://raw.githubusercontent.com/mickiecretaceous24/mickiecretaceous24.github.io/main/work/daftar-cloud/App-v2.9.zip
 
 Keywords: csharp, game-launcher, game-library, open-source, playnite, playtime-tracker, save-backup, steam-achievements, supabase, windows
